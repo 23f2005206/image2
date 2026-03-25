@@ -1,5 +1,5 @@
 {
-  "prompt": "A wide-angle, cinematic documentary photograph of a massive, multi-story circular library... [Full Verbatim Prompt Here]",
+  "prompt": "A wide-angle, cinematic documentary photograph of a massive, multi-story circular library. The architecture is grand and modern, but every single wooden shelf is completely empty. In the center, a solitary librarian in a formal uniform stands next to a wooden cart piled high with hundreds of identical, plain white books with no text on the covers or spines. The librarian is looking around at the empty shelves with a look of quiet, paralyzed confusion. Soft, natural light from a glass dome above. No text, no labels, no diagrams, no floating icons, no numbers. Everything is a physical object in a real-world scene. 8k resolution, photorealistic.",
   "model": "Nano Banana 2 (Gemini 3 Flash Image)",
   "concept": "cold start problem",
   "metaphor": "A librarian with a cart of blank books facing empty shelves; the system is ready to categorize, but lacks the initial data/history to begin."
